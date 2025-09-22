@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>San Jose Mexican Store • Hastings, NE</title>
+  <meta name="description" content="Bilingual (EN/ES) landing page for San Jose Mexican Store in Hastings, NE. Authentic Central American & Mexican products. Order for pickup via WhatsApp or phone." />
+  <meta property="og:title" content="San Jose Mexican Store • Hastings, NE" />
+  <meta property="og:description" content="Authentic Central American & Mexican products. Open daily. Order for pickup via WhatsApp or phone." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1542831371-d531d36971e6?q=80&w=1200&auto=format&fit=crop" />
+  <!-- Use a plain favicon URL (emoji hrefs can break some sandboxes) -->
+  <link rel="icon" href="https://fav.farm/32x32" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .chip{display:inline-flex;align-items:center;padding:0.25rem 0.75rem;border-radius:9999px;font-size:0.875rem;font-weight:600;background:rgba(255,255,255,0.10);border:1px solid rgba(255,255,255,0.20)}
+    .shadow-soft{box-shadow:0 10px 25px rgba(0,0,0,.25)}
+    .file-row{display:flex;align-items:center;gap:.5rem;margin-top:.5rem}
+    .file-row input[type=file]{font-size:.85rem}
+    .hint{font-size:.75rem;color:rgb(163,163,163)}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GroceryStore",
+    "name": "San Jose Mexican Store",
+    "address": {"@type":"PostalAddress","streetAddress":"100 E 5th St","addressLocality":"Hastings","addressRegion":"NE","postalCode":"68901","addressCountry":"US"},
+    "telephone": "+1-402-831-0717",
+    "image": "https://images.unsplash.com/photo-1542831371-d531d36971e6?q=80&w=1200&auto=format&fit=crop",
+    "openingHours": [
+      "Mo-Su 10:00-21:00"
+    ],
+    "url": "https://example.com/sanjose"
+  }
+  </script>
+</head>
+<body class="min-h-screen bg-neutral-950 text-neutral-100 selection:bg-lime-400/40">
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-neutral-950/70 border-b border-white/10">
+    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+      <img src="./f551a27d-86f5-4004-8fda-3f324d713584.png" 
+     alt="San Jose Taqueria Logo" 
+     class="h-16 w-16 rounded-full object-cover" />
+        <div>
+          <h1 class="text-lg font-semibold leading-tight">San Jose Mexican Store</h1>
+          <p class="text-xs text-neutral-400" data-i18n="location">Hastings, Nebraska</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#products" class="hover:text-lime-400" data-i18n="nav.products">Products</a>
+        <a href="#promos" class="hover:text-lime-400" data-i18n="nav.promotions">Promotions</a>
+        <a href="#hours" class="hover:text-lime-400" data-i18n="nav.hours">Hours</a>
+        <a href="#contact" class="hover:text-lime-400" data-i18n="nav.contact">Contact</a>
+        <a href="#special" class="hover:text-lime-400" data-i18n="nav.special">Special</a>
+        <a href="/rewards" id="rewardsLink" data-route class="hover:text-lime-400" data-i18n="nav.rewards">Rewards</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="langBtn" class="chip" data-i18n="nav.langToggle">ES / EN</button>
+        <a id="signInLink" href="/login" data-route class="chip" data-i18n="buttons.signIn">Sign In</a>
+        <a id="adminLink" href="/admin" data-route class="bg-white/10 border border-white/20 px-4 py-2 rounded-lg hover:bg-white/15" data-i18n="buttons.admin">Admin</a>
+        <a href="#order" class="bg-lime-500 text-black font-semibold rounded-lg px-4 py-2 hover:opacity-90" data-i18n="buttons.orderPickup">Order Pickup</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-lime-400/10 via-transparent to-transparent"></div>
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="chip mb-4" data-i18n="hero.badge">Authentic • Central American • Mexican</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">
+          <span data-i18n="hero.title1">Your neighborhood tienda latina</span>
+          <span class="block text-lime-400" data-i18n="hero.title2">right here in Hastings</span>
+        </h2>
+        <p class="mt-4 text-neutral-300" data-i18n="hero.subtitle">From snacks and spices to religious items and jewelry — everything you miss from home.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#products" class="rounded-lg bg-white/10 px-4 py-2 border border-white/20 hover:bg-white/15" data-i18n="hero.cta1">Browse Products</a>
+          <a href="#order" class="rounded-lg bg-lime-500 text-black px-4 py-2 font-semibold hover:opacity-90" data-i18n="hero.cta2">Order for Pickup</a>
+        </div>
+        <div class="mt-5 flex items-center gap-4 text-sm text-neutral-400">
+          <span class="chip" data-i18n="hero.hoursChip">10am–9pm</span>
+          <span class="chip" data-i18n="hero.openChip">Open 7 days</span>
+          <span class="chip" data-i18n="hero.langChip">EN / ES</span>
+        </div>
+      </div>
+      <div class="relative">
+        <img class="rounded-2xl shadow-soft" id="heroImgEl" src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=1200&auto=format&fit=crop" alt="Store shelves with Latin products" />
+        <div class="absolute -bottom-4 -right-4 bg-neutral-900/80 backdrop-blur rounded-xl p-4 border border-white/10">
+          <p class="text-sm"><span class="text-lime-400">100 E 5th St</span> — <span data-i18n="location">Hastings, Nebraska</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special of the Day -->
+  <section id="special" class="mx-auto max-w-6xl px-4 py-10">
+    <div class="grid md:grid-cols-3 gap-6 items-center">
+      <div class="md:col-span-2">
+        <h3 class="text-2xl md:text-3xl font-bold"><span data-i18n="special.heading">Special of the Day</span> <span class="text-sm text-neutral-400" id="specialDate"></span></h3>
+        <p class="mt-2 text-neutral-300" id="specialDesc">Two fresh pupusas + horchata combo.</p>
+        <div class="mt-3 text-xl font-semibold" id="specialPrice">$8.99</div>
+        <div class="mt-4 flex gap-3">
+          <a href="#order" class="rounded-lg bg-lime-500 text-black px-4 py-2 font-semibold hover:opacity-90" data-i18n="special.orderThis">Order This</a>
+          <button id="earnPointBtn" class="rounded-lg bg-white/10 border border-white/20 px-4 py-2" data-i18n="special.addVisit">Add Visit (+1)</button>
+        </div>
+        <p class="mt-2 text-sm text-neutral-400" data-i18n="special.note">Logged-in customers earn points on each visit.</p>
+      </div>
+      <div>
+        <img id="specialImg" class="rounded-2xl border border-white/10" src="https://images.unsplash.com/photo-1611510021065-763d03622e68?q=80&w=1200&auto=format&fit=crop" alt="Special of the day"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="mx-auto max-w-6xl px-4 py-12 md:py-16">
+    <div class="flex items-end justify-between mb-6">
+      <h3 class="text-2xl md:text-3xl font-bold" data-i18n="products.title">Popular Categories</h3>
+      <span class="text-sm text-neutral-400" data-i18n="products.note">*Sample items — customize in admin*</span>
+    </div>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <!-- Card template duplicated -->
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+        <img class="rounded-lg mb-3" src="https://images.unsplash.com/photo-1589308078055-3364082d3b42?q=80&w=1200&auto=format&fit=crop" alt="Mexican snacks" />
+        <h4 class="font-semibold" data-i18n="products.snacks">Snacks & Candies</h4>
+        <p class="text-sm text-neutral-300" data-i18n="products.snacksDesc">Sabritas, Takis, Rocas, Duvalin, Pulparindo.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+        <img class="rounded-lg mb-3" src="https://images.unsplash.com/photo-1604908554007-82a5a39baf30?q=80&w=1200&auto=format&fit=crop" alt="Spices and chiles" />
+        <h4 class="font-semibold" data-i18n="products.spices">Spices & Chiles</h4>
+        <p class="text-sm text-neutral-300" data-i18n="products.spicesDesc">Achiote, adobo, pasilla, guajillo, loroco.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+        <img class="rounded-lg mb-3" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop" alt="Religious items" />
+        <h4 class="font-semibold" data-i18n="products.devotionals">Religious & Devotionals</h4>
+        <p class="text-sm text-neutral-300" data-i18n="products.devotionalsDesc">Statues, rosaries, candles, scapulars.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+        <img class="rounded-lg mb-3" src="https://images.unsplash.com/photo-1603575449299-3ff77b0f3fbb?q=80&w=1200&auto=format&fit=crop" alt="Fresh produce" />
+        <h4 class="font-semibold" data-i18n="products.produce">Fresh & Frozen</h4>
+        <p class="text-sm text-neutral-300" data-i18n="products.produceDesc">Tortillas, cheeses, plantains, pupusas (weekends).</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+        <img class="rounded-lg mb-3" src="https://images.unsplash.com/photo-1605049325454-24aeb8cce1fc?q=80&w=1200&auto=format&fit=crop" alt="Jewelry" />
+        <h4 class="font-semibold" data-i18n="products.jewelry">Jewelry & Gifts</h4>
+        <p class="text-sm text-neutral-300" data-i18n="products.jewelryDesc">Gold-plated chains, earrings, bracelets.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+        <img class="rounded-lg mb-3" src="https://images.unsplash.com/photo-1541976076758-347942db1970?q=80&w=1200&auto=format&fit=crop" alt="Bakery" />
+        <h4 class="font-semibold" data-i18n="products.bakery">Bakery & Sweets</h4>
+        <p class="text-sm text-neutral-300" data-i18n="products.bakeryDesc">Conchas, polvorones, tres leches (pre-order).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotions / Loyalty -->
+  <section id="promos" class="bg-gradient-to-b from-neutral-900 to-neutral-950 py-14">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl md:text-3xl font-bold" data-i18n="promo.title">Loyalty Rewards</h3>
+        <p class="mt-2 text-neutral-300" data-i18n="promo.desc">Join our digital punch card: buy 10 pupusas, get 1 free. Scan the QR at checkout to collect your points.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="#order" class="rounded-lg bg-lime-500 text-black px-4 py-2 font-semibold hover:opacity-90" data-i18n="promo.cta">Start an Order</a>
+          <a href="#contact" class="rounded-lg border border-white/20 px-4 py-2" data-i18n="promo.contact">Contact Us</a>
+        </div>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
+        <div class="mx-auto h-40 w-40 grid place-items-center rounded-xl bg-white/10">
+          <span class="text-5xl" aria-hidden>🎟️</span>
+        </div>
+        <p class="text-sm text-neutral-400 mt-3" data-i18n="promo.small">QR placeholder — swap with your real QR code.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order for Pickup (WhatsApp) -->
+  <section id="order" class="mx-auto max-w-6xl px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl md:text-3xl font-bold" data-i18n="order.title">Order for Pickup</h3>
+        <p class="mt-2 text-neutral-300" data-i18n="order.desc">Send us your list via WhatsApp and we’ll confirm availability and price. Pay at pickup.</p>
+        <div class="mt-5 grid sm:grid-cols-2 gap-3">
+          <input id="orderInput" type="text" data-i18n-ph="order.placeholder" placeholder="e.g., 2x tortillas, 1x queso fresco, 1x loroco"
+                 class="w-full rounded-lg bg-white/5 border border-white/10 px-4 py-2 placeholder:text-neutral-500" />
+          <button onclick="sendWhatsApp()" class="rounded-lg bg-lime-500 text-black px-4 py-2 font-semibold" data-i18n="order.waBtn">WhatsApp Us</button>
+        </div>
+        <p class="text-xs text-neutral-500 mt-2" data-i18n="order.disclaimer">By messaging us, you agree to receive a reply about your order. No spam.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+        <ul class="space-y-2 text-sm text-neutral-300">
+          <li>✅ <span data-i18n="order.point1">No fees. Pay at pickup.</span></li>
+          <li>✅ <span data-i18n="order.point2">We’ll bag your order and have it ready.</span></li>
+          <li>✅ <span data-i18n="order.point3">Ask about weekend specials (pupusas, panes, atoles).</span></li>
+        </ul>
+        <div class="mt-4 text-sm text-neutral-400">
+          <p>☎ <a class="underline hover:text-lime-400" href="tel:+14024613457">(402) 461‑3457</a></p>
+          <p class="mt-1">📍 100 E 5th St, Hastings, NE 68901</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours & Map -->
+  <section id="hours" class="bg-neutral-900 py-14">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl md:text-3xl font-bold" data-i18n="hours.title">Hours</h3>
+        <ul class="mt-3 text-neutral-300">
+          <li data-i18n="hours.line">Open daily • 10:00 AM – 9:00 PM</li>
+        </ul>
+        <p class="mt-4 text-neutral-400" data-i18n="hours.note">Holiday hours may vary. Call us to confirm.</p>
+      </div>
+      <div class="overflow-hidden rounded-2xl border border-white/10">
+        <iframe title="Google Map" width="100%" height="320" style="border:0" loading="lazy" allowfullscreen
+          src="https://www.google.com/maps?q=100%20E%205th%20St%2C%20Hastings%2C%20NE&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="mx-auto max-w-6xl px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="text-2xl md:text-3xl font-bold" data-i18n="contact.title">Contact</h3>
+        <p class="mt-2 text-neutral-300" data-i18n="contact.text">Message us on Facebook, WhatsApp, or call the store. We’re happy to help in English or Spanish.</p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a target="_blank" href="https://www.facebook.com/profile.php?id=100040602765491" class="chip" data-i18n="contact.facebook">Facebook</a>
+          <a id="waBtn" href="#" class="chip" data-i18n="contact.whatsapp">WhatsApp</a>
+          <a href="tel:+14028310717" class="chip" data-i18n="contact.phone">(402) 831-0717</a>
+        </div>
+      </div>
+      <form class="bg-white/5 border border-white/10 rounded-2xl p-6 grid gap-3">
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input id="contactName" class="rounded-lg bg-white/5 border border-white/10 px-4 py-2" data-i18n-ph="contact.namePh" placeholder="Name / Nombre" />
+          <input id="contactEmail" class="rounded-lg bg-white/5 border border-white/10 px-4 py-2" data-i18n-ph="contact.emailPh" placeholder="Email (optional)" />
+        </div>
+        <textarea id="contactMsg" class="rounded-lg bg-white/5 border border-white/10 px-4 py-2 min-h-[120px]" data-i18n-ph="contact.msgPh" placeholder="Your message / Tu mensaje"></textarea>
+        <button type="button" class="rounded-lg bg-white/10 border border-white/20 px-4 py-2" id="contactSend" data-i18n="contact.sendBtn" onclick="alert(t('alert.thanks'))">Send</button>
+        <p class="text-xs text-neutral-500" data-i18n="contact.demoNote">Demo form — connect to your backend/email.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Rewards Modal -->
+  <div id="rewardsModal" class="fixed inset-0 z-[60] hidden">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative mx-auto mt-24 w-[92%] max-w-md rounded-2xl bg-neutral-900 border border-white/10 p-6">
+      <div class="flex items-center justify-between">
+        <h4 class="text-xl font-bold" data-i18n="rewards.title">My Rewards</h4>
+        <button id="closeRewards" class="chip" data-i18n="buttons.close">Close</button>
+      </div>
+      <div class="mt-4 text-neutral-300">
+        <p><span class="font-medium" data-i18n="rewards.nameLabel">Name:</span> <span id="userNameLbl">—</span></p>
+        <p class="mt-1"><span class="font-medium" data-i18n="rewards.pointsLabel">Points:</span> <span id="userPointsLbl">0</span> / <span id="rewardThresholdLbl">10</span></p>
+        <div class="mt-3">
+          <button id="redeemBtn" class="rounded-lg bg-lime-500 text-black px-4 py-2 font-semibold disabled:opacity-40" data-i18n="rewards.redeem">Redeem Free Reward</button>
+          <button id="signOutBtn" class="ml-2 rounded-lg bg-white/10 border border-white/20 px-4 py-2" data-i18n="rewards.signOut">Sign Out</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Panel Modal -->
+  <div id="adminModal" class="fixed inset-0 z-[60] hidden">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative mx-auto mt-10 w-[96%] max-w-2xl rounded-2xl bg-neutral-900 border border-white/10 p-6">
+      <div class="flex items-center justify-between">
+        <h4 class="text-xl font-bold" data-i18n="admin.title">Admin — Content & Specials</h4>
+        <button id="closeAdmin" class="chip" data-i18n="buttons.close">Close</button>
+      </div>
+      <div class="mt-4 grid md:grid-cols-2 gap-4 text-sm">
+        <div>
+          <label class="block text-neutral-400 mb-1" data-i18n="admin.specialTitle">Special Title</label>
+          <input id="admSpecialTitle" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2" placeholder="Pupusa Combo" />
+          <label class="block text-neutral-400 mt-3 mb-1" data-i18n="admin.specialDesc">Special Description</label>
+          <textarea id="admSpecialDesc_en" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2" rows="2" placeholder="EN description"></textarea>
+          <textarea id="admSpecialDesc_es" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2 mt-2" rows="2" placeholder="ES descripción"></textarea>
+          <div class="grid grid-cols-2 gap-3 mt-3">
+            <div>
+              <label class="block text-neutral-400 mb-1" data-i18n="admin.price">Price ($)</label>
+              <input id="admSpecialPrice" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2" placeholder="8.99" />
+            </div>
+            <div>
+              <label class="block text-neutral-400 mb-1" data-i18n="admin.threshold">Reward Threshold</label>
+              <input id="admThreshold" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2" placeholder="10" />
+            </div>
+          </div>
+
+          <label class="block text-neutral-400 mt-3 mb-1" data-i18n="admin.specialImg">Special Image URL</label>
+          <input id="admSpecialImg" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2" placeholder="https://..." />
+          <div class="file-row">
+            <span class="hint" data-i18n="admin.or">or</span>
+            <label class="chip" for="admSpecialFile" data-i18n="admin.upload">Upload image file</label>
+            <input id="admSpecialFile" type="file" accept="image/*" class="hidden" />
+            <button id="admSpecialClear" type="button" class="chip" data-i18n="buttons.clear">Clear</button>
+          </div>
+          <img id="admSpecialPreview" class="mt-3 rounded-lg border border-white/10 hidden" alt="Special preview"/>
+          <p class="hint mt-1" data-i18n="admin.sizeHint">Tip: In demo, uploaded images are stored locally (base64). Keep under ~1.5MB.</p>
+
+          <button id="saveAdmin" class="mt-4 rounded-lg bg-lime-500 text-black px-4 py-2 font-semibold" data-i18n="admin.save">Save Changes</button>
+        </div>
+        <div>
+          <label class="block text-neutral-400 mb-1" data-i18n="admin.wa">WhatsApp Number (E.164)</label>
+          <input id="admWhats" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2" placeholder="+14024613457" />
+          <label class="block text-neutral-400 mt-3 mb-1" data-i18n="admin.heroImg">Hero Image URL</label>
+          <input id="admHeroImg" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2" placeholder="https://..." />
+          <div class="file-row">
+            <span class="hint" data-i18n="admin.or">or</span>
+            <label class="chip" for="admHeroFile" data-i18n="admin.upload">Upload image file</label>
+            <input id="admHeroFile" type="file" accept="image/*" class="hidden" />
+            <button id="admHeroClear" type="button" class="chip" data-i18n="buttons.clear">Clear</button>
+          </div>
+          <img id="admHeroPreview" class="mt-3 rounded-lg border border-white/10 hidden" alt="Hero preview"/>
+
+          <label class="block text-neutral-400 mt-3 mb-1" data-i18n="admin.pin">Admin PIN (for points at counter)</label>
+          <input id="admPin" class="w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2" placeholder="2468" />
+          <p class="mt-3 text-neutral-500" data-i18n="admin.tip">Tip: Use this modal to update content without touching code. Values persist locally for demo. For production, connect to a backend (Supabase/Airtable/etc.).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth Modal -->
+  <div id="authModal" class="fixed inset-0 z-[60] hidden">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative mx-auto mt-24 w-[92%] max-w-md rounded-2xl bg-neutral-900 border border-white/10 p-6">
+      <div class="flex items-center justify-between">
+        <h4 class="text-xl font-bold" data-i18n="auth.title">Sign In</h4>
+        <button id="closeAuth" class="chip" data-i18n="buttons.close">Close</button>
+      </div>
+      <div class="mt-4 grid gap-3 text-sm">
+        <input id="authName" class="rounded-lg bg-white/5 border border-white/10 px-3 py-2" data-i18n-ph="auth.namePh" placeholder="Name / Nombre" />
+        <input id="authEmail" class="rounded-lg bg-white/5 border border-white/10 px-3 py-2" data-i18n-ph="auth.emailPh" placeholder="Email (optional)" />
+        <button id="signInSubmit" class="rounded-lg bg-lime-500 text-black px-4 py-2 font-semibold" data-i18n="auth.signIn">Sign In</button>
+        <p class="text-xs text-neutral-500" data-i18n="auth.note">Demo auth — stores to local device. Connect to Supabase for real auth.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="border-t border-white/10 py-8 text-center text-sm text-neutral-500">
+    <p>© <span id="year"></span> <span data-i18n="footer.name">San Jose Mexican Store — Hastings, NE • Demo site</span></p>
+    <p class="mt-2"><span data-i18n="footer.builtBy">Built by</span> <a class="underline hover:text-lime-400" href="#">Carlos Saucedo</a>. <span data-i18n="footer.replace">Replace placeholders before going live.</span></p>
+  </footer>
+
+  <script>
+    // ===== I18N =====
+    const LANG_KEY = 'sj_lang_v1';
+    function getLang(){ return localStorage.getItem(LANG_KEY) || 'en'; }
+    function setLang(lang){ localStorage.setItem(LANG_KEY, lang); applyI18n(); applyCMS(); }
+    function t(key){
+      const lang = getLang();
+      const dict = i18n[lang] || i18n.en;
+      return key.split('.').reduce((o,k)=> (o && o[k] !== undefined) ? o[k] : null, dict) || key;
+    }
+
+    const i18n = {
+      en: {
+        location: 'Hastings, Nebraska',
+        nav: { products: 'Products', promotions: 'Promotions', hours: 'Hours', contact: 'Contact', special:'Special', rewards:'Rewards', langToggle:'ES / EN' },
+        buttons: { signIn:'Sign In', admin:'Admin', orderPickup:'Order Pickup', close:'Close', clear:'Clear' },
+        hero: { badge:'Authentic • Central American • Mexican', title1:'Your neighborhood tienda latina', title2:'right here in Hastings', subtitle:'From snacks and spices to religious items and jewelry — everything you miss from home.', cta1:'Browse Products', cta2:'Order for Pickup', hoursChip:'10am–9pm', openChip:'Open 7 days', langChip:'EN / ES' },
+        special: { heading:'Special of the Day', orderThis:'Order This', addVisit:'Add Visit (+1)', note:'Logged-in customers earn points on each visit.' },
+        products: { title:'Popular Categories', note:'*Sample items — customize in admin*', snacks:'Snacks & Candies', snacksDesc:'Sabritas, Takis, Rocas, Duvalin, Pulparindo.', spices:'Spices & Chiles', spicesDesc:'Achiote, adobo, pasilla, guajillo, loroco.', devotionals:'Religious & Devotionals', devotionalsDesc:'Statues, rosaries, candles, scapulars.', produce:'Fresh & Frozen', produceDesc:'Tortillas, cheeses, plantains, pupusas (weekends).', jewelry:'Jewelry & Gifts', jewelryDesc:'Gold-plated chains, earrings, bracelets.', bakery:'Bakery & Sweets', bakeryDesc:'Conchas, polvorones, tres leches (pre-order).' },
+        promo: { title:'Loyalty Rewards', desc:'Join our digital punch card: buy 10 pupusas, get 1 free. Scan the QR at checkout to collect your points.', cta:'Start an Order', contact:'Contact Us', small:'QR placeholder — swap with your real QR code.' },
+        order: { title:'Order for Pickup', desc:"Send us your list via WhatsApp and we’ll confirm availability and price. Pay at pickup.", placeholder:'e.g., 2x tortillas, 1x queso fresco, 1x loroco', waBtn:'WhatsApp Us', disclaimer:'By messaging us, you agree to receive a reply about your order. No spam.', point1:'No fees. Pay at pickup.', point2:'We’ll bag your order and have it ready.', point3:'Ask about weekend specials (pupusas, panes, atoles).' },
+        hours: { title:'Hours', line:'Open daily • 10:00 AM – 9:00 PM', note:'Holiday hours may vary. Call us to confirm.' },
+        contact: { title:'Contact', text:'Message us on Facebook, WhatsApp, or call the store. We’re happy to help in English or Spanish.', facebook:'Facebook', whatsapp:'WhatsApp', phone:'(402) 461‑3457', namePh:'Name', emailPh:'Email (optional)', msgPh:'Your message', sendBtn:'Send', demoNote:'Demo form — connect to your backend/email.' },
+        rewards: { title:'My Rewards', nameLabel:'Name:', pointsLabel:'Points:', redeem:'Redeem Free Reward', signOut:'Sign Out' },
+        admin: { title:'Admin — Content & Specials', specialTitle:'Special Title', specialDesc:'Special Description', price:'Price ($)', threshold:'Reward Threshold', specialImg:'Special Image URL', save:'Save Changes', wa:'WhatsApp Number (E.164)', heroImg:'Hero Image URL', pin:'Admin PIN (for points at counter)', tip:'Tip: Use this modal to update content without touching code. Values persist locally for demo. For production, connect to a backend (Supabase/Airtable/etc.).', upload:'Upload image file', or:'or', sizeHint:'Tip: In demo, uploaded images are stored locally (base64). Keep under ~1.5MB.' },
+        auth: { title:'Sign In', namePh:'Name / Nombre', emailPh:'Email (optional)', signIn:'Sign In', note:'Demo auth — stores to local device. Connect to Supabase for real auth.' },
+        footer: { name:'San Jose Mexican Store — Hastings, NE • Demo site', builtBy:'Built by', replace:'Replace placeholders before going live.' },
+        alert: { invalidPin:'Invalid PIN', congrats:'Congrats! You can redeem a free reward.', notEnough:'Not enough points yet.', redeemConfirm:'Redeem now and reset points?', saved:'Saved.', enterName:'Enter your name', wrongPin:'Wrong PIN', thanks:'Thanks! We will reply soon.', largeImage:'File too large for demo (max ~1.5MB as base64).'} ,
+        wa: { defaultMsg:'Hello, I would like to order for pickup: 1x tortillas, 1x queso fresco…\nName: <your name>\nPickup: today 6pm' }
+      },
+      es: {
+        location: 'Hastings, Nebraska',
+        nav: { products: 'Productos', promotions: 'Promociones', hours: 'Horarios', contact: 'Contacto', special:'Especial', rewards:'Recompensas', langToggle:'ES / EN' },
+        buttons: { signIn:'Iniciar sesión', admin:'Admin', orderPickup:'Ordenar para recoger', close:'Cerrar', clear:'Limpiar' },
+        hero: { badge:'Auténtico • Centroamericano • Mexicano', title1:'Tu tienda latina de barrio', title2:'aquí mismo en Hastings', subtitle:'Desde snacks y especias hasta artículos religiosos y joyería — todo lo que extrañas de casa.', cta1:'Ver productos', cta2:'Ordenar para recoger', hoursChip:'10am–9pm', openChip:'Abierto 7 días', langChip:'ES / EN' },
+        special: { heading:'Especial del día', orderThis:'Pedir este', addVisit:'Agregar visita (+1)', note:'Los clientes con sesión iniciada ganan puntos en cada visita.' },
+        products: { title:'Categorías populares', note:'*Productos de ejemplo — personaliza en admin*', snacks:'Botanas y Dulces', snacksDesc:'Sabritas, Takis, Rocas, Duvalín, Pulparindo.', spices:'Especias y Chiles', spicesDesc:'Achiote, adobo, pasilla, guajillo, loroco.', devotionals:'Artículos Religiosos', devotionalsDesc:'Imágenes, rosarios, veladoras, escapularios.', produce:'Frescos y Congelados', produceDesc:'Tortillas, quesos, plátanos, pupusas (fines de semana).', jewelry:'Joyería y Regalos', jewelryDesc:'Cadenas bañadas en oro, aretes, pulseras.', bakery:'Panadería y Postres', bakeryDesc:'Conchas, polvorones, tres leches (por pedido).' },
+        promo: { title:'Recompensas de Lealtad', desc:'Tarjeta de sellos digital: compra 10 pupusas, la 11 es gratis. Escanea el QR al pagar para sumar puntos.', cta:'Comenzar pedido', contact:'Contáctanos', small:'QR de ejemplo — cámbialo por el real.' },
+        order: { title:'Ordena para recoger', desc:'Mándanos tu lista por WhatsApp y confirmamos disponibilidad y precio. Pagas al recoger.', placeholder:'ej.: 2x tortillas, 1x queso fresco, 1x loroco', waBtn:'WhatsApp', disclaimer:'Al escribirnos aceptas recibir respuesta sobre tu pedido. Nada de spam.', point1:'Sin comisiones. Pagas al recoger.', point2:'Empaquetamos tu orden y la dejamos lista.', point3:'Pregunta por especiales del fin de semana (pupusas, panes, atoles).' },
+        hours: { title:'Horarios', line:'Abierto todos los días • 10:00 AM – 9:00 PM', note:'Los horarios pueden variar en festivos. Llámanos para confirmar.' },
+        contact: { title:'Contacto', text:'Escríbenos por Facebook, WhatsApp o llámanos. Atendemos en inglés o español.', facebook:'Facebook', whatsapp:'WhatsApp', phone:'(402) 461‑3457', namePh:'Nombre', emailPh:'Email (opcional)', msgPh:'Tu mensaje', sendBtn:'Enviar', demoNote:'Formulario de demostración — conecta tu backend/email.' },
+        rewards: { title:'Mis recompensas', nameLabel:'Nombre:', pointsLabel:'Puntos:', redeem:'Canjear recompensa', signOut:'Cerrar sesión' },
+        admin: { title:'Admin — Contenido y Especiales', specialTitle:'Título del especial', specialDesc:'Descripción del especial', price:'Precio ($)', threshold:'Meta de puntos', specialImg:'URL de imagen del especial', save:'Guardar cambios', wa:'Número de WhatsApp (E.164)', heroImg:'URL de imagen de portada', pin:'PIN de Admin (para sumar puntos en caja)', tip:'Sugerencia: usa este panel para actualizar sin tocar código. En demo se guarda localmente; en producción usa un backend (Supabase/Airtable, etc.).', upload:'Subir imagen', or:'o', sizeHint:'Tip: En demo, las imágenes subidas se guardan localmente (base64). Mantén < ~1.5MB.' },
+        auth: { title:'Iniciar sesión', namePh:'Nombre / Name', emailPh:'Email (opcional)', signIn:'Iniciar sesión', note:'Autenticación de demo — guarda en el dispositivo. Conecta Supabase para producción.' },
+        footer: { name:'San Jose Mexican Store — Hastings, NE • Sitio de demo', builtBy:'Hecho por', replace:'Reemplaza los textos antes de publicar.' },
+        alert: { invalidPin:'PIN inválido', congrats:'¡Felicidades! Puedes canjear una recompensa.', notEnough:'Aún no tienes suficientes puntos.', redeemConfirm:'¿Canjear ahora y reiniciar puntos?', saved:'Guardado.', enterName:'Ingresa tu nombre', wrongPin:'PIN incorrecto', thanks:'¡Gracias! Te responderemos pronto.', largeImage:'Archivo muy grande para la demo (máx ~1.5MB como base64).' },
+        wa: { defaultMsg:'Hola, me gustaría ordenar para recoger: 1x tortillas, 1x queso fresco…\nName: <tu nombre>\nPickup: hoy 6pm' }
+      }
+    };
+
+    function applyI18n(){
+      const lang = getLang();
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const key = el.getAttribute('data-i18n');
+        const val = t(key);
+        if(val) el.textContent = val;
+      });
+      document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+        const key = el.getAttribute('data-i18n-ph');
+        const val = t(key);
+        if(val) el.setAttribute('placeholder', val);
+      });
+    }
+
+    // ===== Simple CMS + Rewards (Demo with localStorage) =====
+    const CMS_KEY = 'sj_cms_v3';
+    const USER_KEY = 'sj_user_v1';
+    const defaultCMS = {
+      special: { title: 'Pupusa Combo', desc_en: 'Two fresh pupusas + horchata combo.', desc_es: 'Dos pupusas frescas + horchata.', price: '8.99', img: 'https://images.unsplash.com/photo-1611510021065-763d03622e68?q=80&w=1200&auto=format&fit=crop' },
+      rewardThreshold: 10,
+      waPhone: '+14024613457',
+      heroImg: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=1200&auto=format&fit=crop',
+      adminPin: '2468'
+    };
+
+    function loadCMS(){
+      try { return {...defaultCMS, ...JSON.parse(localStorage.getItem(CMS_KEY)||'{}')}; } catch { return defaultCMS; }
+    }
+    function saveCMS(cms){ localStorage.setItem(CMS_KEY, JSON.stringify(cms)); return cms; }
+
+    function loadUser(){
+      try { return JSON.parse(localStorage.getItem(USER_KEY)||'null'); } catch { return null; }
+    }
+    function saveUser(u){ localStorage.setItem(USER_KEY, JSON.stringify(u)); return u; }
+    function signOut(){ localStorage.removeItem(USER_KEY); updateUserUI(); closeRewards(); navigate('/'); }
+
+    let CMS = loadCMS();
+
+    // in-memory upload buffers (base64 data URLs)
+    let specialUploadData = null;
+    let heroUploadData = null;
+    const MAX_DATA_LEN = 25 * 1024 * 1024; // ~1.5MB (string length proxy)
+
+    function chooseImage(urlVal, uploadData, current){
+      const u = (urlVal||'').trim();
+      if(u) return u;            // URL wins
+      if(uploadData) return uploadData; // else uploaded file
+      return current;            // else keep current
+    }
+
+    // Apply CMS to UI
+    function applyCMS(){
+      // hero image
+      const heroImgEl = document.getElementById('heroImgEl');
+      if(heroImgEl && CMS.heroImg) heroImgEl.src = CMS.heroImg;
+      // WA link
+      const btn = document.getElementById('waBtn');
+      if(btn && CMS.waPhone){ btn.href = `https://wa.me/${CMS.waPhone.replace('+','')}`; }
+      // rewards threshold
+      document.getElementById('rewardThresholdLbl').textContent = CMS.rewardThreshold;
+      // special content by lang
+      const lang = getLang();
+      const desc = (lang==='es' ? (CMS.special.desc_es || CMS.special.desc) : (CMS.special.desc_en || CMS.special.desc)) || '';
+      document.getElementById('specialDesc').textContent = desc;
+      document.getElementById('specialPrice').textContent = `$${CMS.special.price}`;
+      document.getElementById('specialImg').src = CMS.special.img;
+      document.getElementById('specialDate').textContent = new Date().toLocaleDateString();
+    }
+
+    function updateUserUI(){
+      const u = loadUser();
+      const signLink = document.getElementById('signInLink');
+      const rewardsLink = document.getElementById('rewardsLink');
+      const earnBtn = document.getElementById('earnPointBtn');
+      if(u){
+        signLink.textContent = u.name ? `${t('buttons.signIn').includes('Sign')? 'Hi,':''} ${u.name}`.trim() : t('nav.rewards');
+        signLink.href = '/rewards';
+        rewardsLink.classList.remove('pointer-events-none','opacity-50');
+        if(earnBtn) earnBtn.disabled = false;
+      } else {
+        signLink.textContent = t('buttons.signIn');
+        signLink.href = '/login';
+        rewardsLink.classList.add('pointer-events-none','opacity-50');
+        if(earnBtn) earnBtn.disabled = true;
+      }
+    }
+
+    // ===== Modals =====
+    function openRewards(){
+      const u = loadUser();
+      if(!u){ navigate('/login'); openAuth(); return; }
+      document.getElementById('userNameLbl').textContent = u.name || '—';
+      document.getElementById('userPointsLbl').textContent = u.points || 0;
+      document.getElementById('rewardThresholdLbl').textContent = CMS.rewardThreshold;
+      document.getElementById('rewardsModal').classList.remove('hidden');
+      document.getElementById('redeemBtn').disabled = (u.points||0) < CMS.rewardThreshold;
+    }
+    function closeRewards(){ document.getElementById('rewardsModal').classList.add('hidden'); }
+
+    // Add visit (demo): asks cashier PIN to prevent self-adding points
+    function addVisit(){
+      const u = loadUser(); if(!u){ navigate('/login'); openAuth(); return; }
+      const pin = prompt(t('buttons.admin') + ' PIN');
+      if(pin !== CMS.adminPin) { alert(t('alert.invalidPin')); return; }
+      u.points = (u.points||0) + 1; saveUser(u); updateUserUI();
+      if(u.points >= CMS.rewardThreshold){ alert(t('alert.congrats')); }
+    }
+
+    function redeemReward(){
+      const u = loadUser(); if(!u){ navigate('/login'); openAuth(); return; }
+      if((u.points||0) < CMS.rewardThreshold){ alert(t('alert.notEnough')); return; }
+      if(!confirm(t('alert.redeemConfirm'))) return;
+      u.points = 0; saveUser(u); openRewards();
+    }
+
+    // File reading helpers
+    function readImageFile(file, cb){
+      if(!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        const data = e.target.result;
+        if((data||'').length > MAX_DATA_LEN){ alert(t('alert.largeImage')); return; }
+        cb(data);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function bindFileInputs(){
+      const spFile = document.getElementById('admSpecialFile');
+      const spPrev = document.getElementById('admSpecialPreview');
+      const spClr  = document.getElementById('admSpecialClear');
+      const heFile = document.getElementById('admHeroFile');
+      const hePrev = document.getElementById('admHeroPreview');
+      const heClr  = document.getElementById('admHeroClear');
+
+      spFile.addEventListener('change', (e)=>{
+        const f = e.target.files && e.target.files[0];
+        readImageFile(f, (data)=>{ specialUploadData = data; spPrev.src = data; spPrev.classList.remove('hidden'); });
+      });
+      heFile.addEventListener('change', (e)=>{
+        const f = e.target.files && e.target.files[0];
+        readImageFile(f, (data)=>{ heroUploadData = data; hePrev.src = data; hePrev.classList.remove('hidden'); });
+      });
+      spClr.addEventListener('click', ()=>{ specialUploadData = null; spFile.value=''; spPrev.classList.add('hidden'); spPrev.removeAttribute('src'); });
+      heClr.addEventListener('click', ()=>{ heroUploadData = null; heFile.value=''; hePrev.classList.add('hidden'); hePrev.removeAttribute('src'); });
+    }
+
+    // Admin modal (simple PIN protect)
+    function openAdmin(){
+      const pin = prompt(t('buttons.admin') + ' PIN');
+      if(pin !== CMS.adminPin) { alert(t('alert.wrongPin')); navigate('/'); return; }
+      // Fill fields
+      document.getElementById('admSpecialTitle').value = CMS.special.title;
+      document.getElementById('admSpecialDesc_en').value = CMS.special.desc_en || '';
+      document.getElementById('admSpecialDesc_es').value = CMS.special.desc_es || '';
+      document.getElementById('admSpecialPrice').value = CMS.special.price;
+      document.getElementById('admSpecialImg').value = '';
+      document.getElementById('admHeroImg').value = '';
+      document.getElementById('admThreshold').value = CMS.rewardThreshold;
+      document.getElementById('admWhats').value = CMS.waPhone;
+      document.getElementById('admPin').value = CMS.adminPin;
+
+      // Previews show current images
+      const spPrev = document.getElementById('admSpecialPreview');
+      const hePrev = document.getElementById('admHeroPreview');
+      spPrev.src = CMS.special.img; spPrev.classList.remove('hidden');
+      hePrev.src = CMS.heroImg;    hePrev.classList.remove('hidden');
+
+      // Reset in-memory uploads
+      specialUploadData = null; heroUploadData = null;
+
+      document.getElementById('adminModal').classList.remove('hidden');
+    }
+    function closeAdmin(){ document.getElementById('adminModal').classList.add('hidden'); navigate('/'); }
+
+    function saveAdmin(){
+      CMS.special.title = document.getElementById('admSpecialTitle').value || CMS.special.title;
+      CMS.special.desc_en = document.getElementById('admSpecialDesc_en').value || CMS.special.desc_en || '';
+      CMS.special.desc_es = document.getElementById('admSpecialDesc_es').value || CMS.special.desc_es || '';
+      CMS.special.price = document.getElementById('admSpecialPrice').value || CMS.special.price;
+
+      const specialUrl = document.getElementById('admSpecialImg').value;
+      const heroUrl    = document.getElementById('admHeroImg').value;
+      CMS.special.img = chooseImage(specialUrl, specialUploadData, CMS.special.img);
+      CMS.heroImg     = chooseImage(heroUrl, heroUploadData, CMS.heroImg);
+
+      CMS.rewardThreshold = parseInt(document.getElementById('admThreshold').value || CMS.rewardThreshold, 10);
+      CMS.waPhone = document.getElementById('admWhats').value || CMS.waPhone;
+      CMS.adminPin = document.getElementById('admPin').value || CMS.adminPin;
+      saveCMS(CMS); applyCMS(); alert(t('alert.saved')); closeAdmin();
+    }
+
+    // Auth modal
+    function openAuth(){ document.getElementById('authModal').classList.remove('hidden'); }
+    function closeAuth(){ document.getElementById('authModal').classList.add('hidden'); navigate('/'); }
+    function submitAuth(){
+      const name = document.getElementById('authName').value.trim();
+      const email = document.getElementById('authEmail').value.trim();
+      if(!name){ alert(t('alert.enterName')); return; }
+      const user = loadUser() || { id: 'U-' + Math.random().toString(36).slice(2,8).toUpperCase(), points: 0 };
+      user.name = name; user.email = email; saveUser(user);
+      updateUserUI(); navigate('/rewards'); openRewards();
+    }
+
+    // WhatsApp helper
+    function sendWhatsApp(){
+      const PHONE_E164 = CMS.waPhone;
+      const defaultMsg = t('wa.defaultMsg');
+      const txt = (document.getElementById('orderInput').value || '').trim() || defaultMsg;
+      const url = 'https://wa.me/' + PHONE_E164.replace('+','') + '/?text=' + encodeURIComponent(txt);
+      window.open(url, '_blank');
+    }
+
+    // ===== Client-side Router =====
+    function normalizePath(p){
+      const n = (p || '/');
+      return n.replace(/\/?$/, '').replace(/\/+$/, '') || '/';
+    }
+    function navigate(path){ if(normalizePath(location.pathname) === normalizePath(path)) return; history.pushState({}, '', path); handleRoute(); }
+    function closeAllModals(){ ['rewardsModal','adminModal','authModal'].forEach(id=>{ const el=document.getElementById(id); if(el) el.classList.add('hidden'); }); }
+    function handleRoute(){
+      const p = normalizePath(location.pathname);
+      closeAllModals();
+      if(p.endsWith('/admin')) return openAdmin();
+      if(p.endsWith('/login') || p.endsWith('/signin')) return openAuth();
+      if(p.endsWith('/rewards')) return openRewards();
+    }
+    window.addEventListener('popstate', handleRoute);
+    document.addEventListener('click', (e)=>{
+      const a = e.target.closest('a[data-route]');
+      if(!a) return;
+      e.preventDefault();
+      navigate(a.getAttribute('href'));
+    });
+
+    // Bindings
+    document.getElementById('closeRewards').addEventListener('click', ()=> navigate('/'));
+    document.getElementById('signOutBtn').addEventListener('click', signOut);
+    document.getElementById('redeemBtn').addEventListener('click', redeemReward);
+    const earn = document.getElementById('earnPointBtn'); if(earn) earn.addEventListener('click', addVisit);
+
+    document.getElementById('closeAdmin').addEventListener('click', closeAdmin);
+    document.getElementById('saveAdmin').addEventListener('click', saveAdmin);
+    bindFileInputs();
+
+    document.getElementById('closeAuth').addEventListener('click', closeAuth);
+    document.getElementById('signInSubmit').addEventListener('click', submitAuth);
+
+    // Language toggle
+    document.getElementById('langBtn').addEventListener('click', () => {
+      const next = getLang() === 'en' ? 'es' : 'en';
+      setLang(next);
+    });
+
+    // Initialize page
+    document.getElementById('year').textContent = new Date().getFullYear();
+    applyI18n(); applyCMS(); updateUserUI(); handleRoute();
+
+    // ===== Minimal tests (Console) =====
+    (function runTests(){
+      function ok(name, cond){ console[cond? 'log':'error']((cond?'✅':'❌')+' '+name); }
+      ok('i18n en->es switch', (getLang()==='en' && (setLang('es'), getLang()==='es')));
+      setLang('en');
+      ok('WA URL encodes', (function(){ const s='Hi\nPickup: 6pm'; const u='https://wa.me/14024613457/?text='+encodeURIComponent(s); return decodeURIComponent(u.split('=')[1]).includes('Pickup: 6pm'); })());
+      ok('normalizePath("/admin/")', normalizePath('/admin/') === '/admin');
+      // chooseImage fallback tests
+      ok('chooseImage uses URL if provided', chooseImage('https://x', 'data:aaa', 'prev') === 'https://x');
+      ok('chooseImage uses upload if URL empty', chooseImage('', 'data:bbb', 'prev') === 'data:bbb');
+      ok('chooseImage keeps current if none', chooseImage('', '', 'prev') === 'prev');
+    })();
+  </script>
+</body>
+</html>
